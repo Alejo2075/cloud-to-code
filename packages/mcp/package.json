@@ -46,7 +46,7 @@
     "@cloud-to-code/provider-aws": "workspace:*",
     "@cloud-to-code/reconstruction": "workspace:*",
     "@cloud-to-code/validator": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
